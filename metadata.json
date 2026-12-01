@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Sport",
+  "description": "Global sports intelligence platform delivering live match coverage, multi-sport scoreboards, tactical analysis, competition standings, and player analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

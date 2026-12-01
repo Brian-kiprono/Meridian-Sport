@@ -1,0 +1,1684 @@
+For this project, I recommend going considerably further than a conventional ESPN-style redesign.
+
+We should build an original, global sports intelligence ecosystem: a premium sports platform that combines live match coverage, advanced statistics, interactive visualizations, team and player intelligence, fixtures, standings, and match analysis.
+
+One important difference from the previous 3D portfolio project: this should be a complete, practical sports product, not just a visually impressive interface.
+
+I recommend using React, TypeScript, Vite, a modular API architecture, real-time data adapters, and Firebase as the preferred optional authentication and storage infrastructure. The application should work beautifully even before API credentials, authentication credentials, or backend services are configured.
+
+There must be two clearly distinguished operating modes:
+- Live mode: Uses genuinely connected sports data providers.
+- Demo mode: Uses realistic, clearly labelled sample data without pretending that simulated scores are live.
+Also, no AI builder can guarantee zero errors or unlimited development time. The prompt below instructs Google AI Studio to invest its available execution time in completing the entire application, running checks, correcting errors, and verifying the production build rather than stopping at a prototype.
+MASTER PROMPT — GLOBAL SPORTS INTELLIGENCE PLATFORM
+Single-prompt full implementation
+ Production architecture
+ Vercel + Netlify
+
+PROJECT: GLOBAL SPORTS INTELLIGENCE PLATFORM
+An Original, World-Class Sports Information, Live Coverage, Analytics and Intelligence Ecosystem
+You are not building a simple sports website.
+
+You are building a complete, sophisticated, modern, globally accessible sports intelligence platform inspired by the breadth and usefulness of ESPN, but with an entirely original identity, original interface, original layouts, original visual language, and original user experience.
+
+The goal is to create a platform that brings together the most important aspects of the global sports experience:
+- Live scores.
+- Live match tracking.
+- Upcoming fixtures.
+- Historical results.
+- League standings.
+- Team profiles.
+- Player profiles.
+- Player statistics.
+- Team statistics.
+- Competition information.
+- Match analysis.
+- Interactive charts.
+- Match timelines.
+- Performance comparisons.
+- Sports news and editorial content.
+- Personalized sports dashboards.
+- Search and discovery.
+- Favorites and saved teams.
+- Notifications and alerts.
+- User accounts and personalization.
+The platform should feel like a professional sports intelligence product used by sports enthusiasts, analysts, journalists, fans, and people who want to understand sports beyond simply checking the score.
+
+I want the complete application built, not just a design, landing page, prototype, static dashboard, or collection of disconnected screens.
+
+Take as much time as your available execution environment permits to plan, engineer, implement, inspect, test, refine, and complete the best possible version of this application.
+
+Do not rush.
+
+Do not stop after creating a beautiful homepage.
+
+Do not produce a superficial demonstration of the requirements.
+
+Build the entire product as comprehensively as possible in one continuous implementation process.
+
+If an external service, API key, backend credential, or infrastructure resource is unavailable, implement the corresponding integration architecture, interfaces, configuration, database schema, security rules, and graceful fallback so that the missing service can be activated later without restructuring the application.
+
+Do not pretend unavailable services are connected.
+
+Do not leave the application dependent on credentials that have not been supplied.
+
+The application must remain usable, visually complete, and testable even when optional external integrations are not configured.
+
+1. PRODUCT VISION AND CREATIVE DIRECTION
+Create an original sports intelligence brand.
+
+Do not copy ESPN's logo, branding, exact page layouts, proprietary graphics, or visual identity.
+
+Use ESPN only as a reference for understanding the breadth of a professional sports information platform.
+
+Create an original product that feels more modern, intelligent, visually sophisticated, and exceptionally easy to navigate.
+
+The experience should combine:
+- The clarity of a professional sports broadcast.
+- The information density of an advanced statistics platform.
+- The usability of a premium consumer application.
+- The analytical depth of a sports research dashboard.
+- The responsiveness of a modern real-time application.
+The platform must be visually impressive without becoming cluttered.
+
+Every screen must have a clear hierarchy.
+
+Important information must be easy to find.
+
+Do not overwhelm visitors with dozens of competing panels, flashing elements, unnecessary animations, or excessive information.
+
+Use progressive disclosure: display the most important information first and make deeper statistics available when visitors need them.
+
+Establish a complete visual design system before implementing the screens.
+
+Define:
+- Primary and secondary colors.
+- Background and surface colors.
+- Typography.
+- Font weights.
+- Spacing.
+- Grid systems.
+- Border radii.
+- Shadows.
+- Dividers.
+- Data visualization colors.
+- Status indicators.
+- Interactive states.
+- Animation timings.
+- Responsive breakpoints.
+Recommended visual direction:
+
+A premium editorial sports intelligence interface with a sophisticated dark-first appearance, strong typography, excellent data readability, restrained accent colors, and carefully designed light mode.
+
+The interface should feel professional and modern, not like a generic sports template.
+
+Use meaningful visual differences between:
+- Live matches.
+- Upcoming matches.
+- Completed matches.
+- Delayed matches.
+- Postponed matches.
+- Cancelled matches.
+- Unavailable statistics.
+Do not communicate status using color alone. Include readable text and accessible indicators.
+2. TECHNOLOGY STACK AND ARCHITECTURE
+Choose a reliable, lightweight, modern technology stack.
+
+Preferred frontend:
+- React.
+- TypeScript.
+- Vite.
+- Modern CSS.
+- CSS variables.
+- React Router.
+- TanStack Query for server-state management.
+- Zustand only where shared client state genuinely requires it.
+- Recharts or another lightweight, suitable charting library.
+- Lucide React for icons.
+- Zod for data validation.
+Backend architecture:
+- Serverless API functions.
+- Vercel Functions compatibility.
+- Netlify Functions compatibility.
+- A provider-independent sports API service layer.
+- Firebase as the preferred optional authentication and data-storage integration.
+- Firestore for appropriate user-specific data.
+- Firebase Authentication for account management.
+- Firebase Security Rules for database protection.
+Do not introduce unnecessary dependencies.
+
+Do not install multiple libraries that perform the same job.
+
+Keep the application modular, maintainable, and easy to understand.
+
+Use strict TypeScript wherever practical.
+
+Do not use excessive any.
+
+Do not disable type checking simply to make the build pass.
+
+Do not create an unnecessarily complicated microservice architecture.
+
+A lightweight modular monolith with well-separated responsibilities is preferred.
+3. COMPLETE APPLICATION STRUCTURE
+Build a complete application with the following major sections.
+A. GLOBAL SPORTS HOMEPAGE
+The homepage should function as the central sports intelligence dashboard.
+
+Include:
+1. A premium header.
+2. Global sports navigation.
+3. Search.
+4. Date navigation.
+5. A live sports section.
+6. Featured matches.
+7. Upcoming fixtures.
+8. Important competition standings.
+9. Featured teams and players.
+10. Latest sports news.
+11. Trending competitions.
+12. A personalized content area where applicable.
+The homepage must adapt to the actual available data.
+
+Do not display empty sections unnecessarily.
+
+If no live matches are available, display upcoming matches and recent results instead.
+
+Include a clear live-match count only when supported by actual data.
+
+Visitors should be able to discover important sports information without navigating through many pages.
+B. LIVE SCORES CENTER
+This is one of the most important features.
+
+Build a comprehensive live scores interface.
+
+Support multiple sports through a modular architecture.
+
+Include, where supported by the configured provider:
+- Football / Soccer.
+- Basketball.
+- Tennis.
+- Cricket.
+- Rugby.
+- American Football.
+- Baseball.
+- Other sports that can be integrated through the provider architecture.
+Create sport-specific score representations.
+
+Do not use one generic score component for every sport.
+
+For football:
+- Home team.
+- Away team.
+- Score.
+- Match minute.
+- Match status.
+- Competition.
+- Venue, where available.
+- Important events.
+- Half-time and full-time states.
+For basketball:
+- Team scores.
+- Quarter.
+- Game clock.
+- Period scores.
+- Match status.
+For tennis:
+- Player names.
+- Sets.
+- Games.
+- Points.
+- Serving indicator where supported.
+- Match status.
+For cricket:
+- Innings.
+- Runs.
+- Wickets.
+- Overs.
+- Batting and bowling information where supported.
+Each sport must have its own appropriate data presentation.
+
+Organize matches by:
+- Sport.
+- Competition.
+- Date.
+- Live status.
+- Upcoming.
+- Finished.
+Provide filtering and sorting.
+
+Users should be able to:
+- View all matches.
+- View live matches only.
+- Select a sport.
+- Select a competition.
+- Select a date.
+- Search for a team.
+- Open a match.
+- Favorite a match.
+- Follow a team.
+Implement a proper date selector with previous and next day navigation.
+
+Display the correct match time in the visitor's local timezone while preserving the original source timestamp.
+
+Clearly distinguish scheduled times from live match clocks.
+C. MATCH CENTER
+Every match must have a dedicated match center.
+
+This should be one of the most sophisticated parts of the platform.
+
+Create sport-specific match detail pages.
+
+For football, include:
+Match Overview
+- Teams.
+- Team crests.
+- Score.
+- Competition.
+- Match date.
+- Kickoff time.
+- Venue.
+- Referee where available.
+- Match status.
+Match Timeline
+Display important events:
+- Goals.
+- Assists.
+- Yellow cards.
+- Red cards.
+- Substitutions.
+- Penalties.
+- VAR events where supplied.
+- Half-time.
+- Full-time.
+Use a chronological interactive timeline.
+Match Statistics
+Display available statistics such as:
+- Possession.
+- Shots.
+- Shots on target.
+- Corners.
+- Fouls.
+- Offsides.
+- Pass accuracy.
+- Total passes.
+- Saves.
+- Expected goals (xG), only when supplied by the provider.
+Use clear visual comparisons.
+Lineups
+Display:
+- Starting eleven.
+- Formation.
+- Substitutes.
+- Player positions.
+- Player names.
+- Available player ratings.
+- Substitution information.
+Create a visually attractive football pitch visualization.
+Additional Tabs
+- Overview.
+- Commentary.
+- Statistics.
+- Lineups.
+- Head-to-head.
+- Standings.
+- Related news.
+Only show data that is actually available.
+
+Never invent match events or statistics.
+
+For other sports, adapt the match center to their actual rules and available data.
+D. FIXTURES AND RESULTS
+Create a complete fixtures and results section.
+
+Include:
+- Daily fixtures.
+- Weekly fixtures.
+- Competition fixtures.
+- Team fixtures.
+- Recent results.
+- Upcoming matches.
+- Historical results where supported.
+Provide:
+- Date filters.
+- Competition filters.
+- Sport filters.
+- Team filters.
+- Search.
+- Sorting.
+Allow visitors to move easily between dates.
+
+Make it easy to distinguish upcoming matches from completed matches.
+
+All times must be correctly converted to the visitor's timezone.
+E. LEAGUE STANDINGS AND TABLES
+Build dynamic competition standings.
+
+For football, display:
+- Position.
+- Team.
+- Played.
+- Won.
+- Drawn.
+- Lost.
+- Goals for.
+- Goals against.
+- Goal difference.
+- Points.
+- Recent form.
+- Qualification or relegation status, when available.
+For other sports, use appropriate competition-specific ranking metrics.
+
+Implement:
+- Responsive tables.
+- Sortable columns where appropriate.
+- Team links.
+- Competition filters.
+- Season selectors.
+- Form indicators.
+- Qualification indicators.
+- Promotion and relegation markers when applicable.
+Use accessible visual representations.
+
+Do not hardcode league positions.
+
+Standings must come from the connected provider or explicitly labelled sample data.
+F. TEAM PROFILES
+Every team should have a dedicated profile.
+
+Include:
+- Team name.
+- Logo or crest.
+- Country.
+- Sport.
+- Competition.
+- Home venue.
+- Founded date where available.
+- Coach or manager where available.
+- Current position.
+- Recent form.
+- Upcoming fixtures.
+- Recent results.
+- Team statistics.
+- Squad.
+- Related news.
+Create dedicated team navigation tabs:
+- Overview.
+- Fixtures.
+- Results.
+- Squad.
+- Statistics.
+- Competitions.
+- News.
+Allow users to follow teams.
+
+Do not invent missing team information.
+G. PLAYER PROFILES
+Every player should have a dedicated profile.
+
+Include:
+- Player photograph where legally available.
+- Name.
+- Nationality.
+- Age or date of birth where permitted and supplied.
+- Position.
+- Current team.
+- Jersey number.
+- Physical information where available.
+- Career information where available.
+Statistics should adapt to the sport.
+
+Football examples:
+- Appearances.
+- Goals.
+- Assists.
+- Minutes played.
+- Shots.
+- Pass accuracy.
+- Tackles.
+- Interceptions.
+- Cards.
+- Player ratings where available.
+Basketball examples:
+- Points.
+- Rebounds.
+- Assists.
+- Steals.
+- Blocks.
+- Field goal percentage.
+- Three-point percentage.
+Tennis examples:
+- Ranking.
+- Win-loss record.
+- Titles.
+- Surface performance.
+- Match statistics.
+Include season selectors where data supports them.
+
+Create interactive performance charts.
+
+Allow users to compare relevant player statistics.
+
+Do not fabricate player statistics.
+H. COMPETITIONS AND TOURNAMENTS
+Create dedicated competition pages.
+
+Include:
+- Competition information.
+- Country.
+- Season.
+- Participating teams.
+- Current standings.
+- Fixtures.
+- Results.
+- Top scorers where available.
+- Competition statistics.
+- Recent news.
+Support different competition formats.
+
+Do not assume every competition uses a league table.
+
+Knockout tournaments, group stages, playoffs, and multi-stage competitions must be represented appropriately.
+I. SPORTS STATISTICS AND ANALYTICS
+Build a dedicated analytics environment.
+
+This is where the product should differentiate itself from ordinary sports information websites.
+
+Include:
+- Team performance trends.
+- Player performance trends.
+- Scoring statistics.
+- Possession trends.
+- Win percentages.
+- Home and away performance.
+- Recent form.
+- Head-to-head comparisons.
+- Competition statistics.
+- Historical comparisons.
+Use interactive charts.
+
+Charts must have:
+- Clear labels.
+- Correct units.
+- Tooltips.
+- Responsive layouts.
+- Accessible alternatives.
+- Meaningful legends.
+- Loading states.
+- Empty states.
+Use suitable visualizations:
+- Line charts for performance over time.
+- Bar charts for comparisons.
+- Area charts for cumulative statistics.
+- Radar charts only when they meaningfully communicate multiple comparable metrics.
+- Tables for exact statistical values.
+Do not add charts simply for decoration.
+
+Every chart must communicate useful information.
+
+Clearly identify the source and period of statistics.
+
+Never imply that correlation proves causation.
+
+Do not generate predictive claims without a genuine, clearly described analytical model.
+J. INTERACTIVE MATCH ANALYSIS
+Create an advanced match analysis section.
+
+Allow visitors to explore:
+- Team comparisons.
+- Player comparisons.
+- Form comparisons.
+- Head-to-head results.
+- Scoring patterns.
+- Home versus away performance.
+- Performance by time period.
+For football, consider:
+- Shot maps, if location data exists.
+- Passing networks, if event data exists.
+- Heat maps, if player tracking or positional data exists.
+- Expected goals, if supplied.
+- Formation comparisons.
+If the configured API does not provide the necessary detailed data, do not invent visualizations.
+
+Show a clear explanation that the relevant data is unavailable.
+
+Use available statistics to provide meaningful comparisons instead.
+K. SPORTS NEWS AND EDITORIAL
+Create a professional sports editorial section.
+
+Include:
+- Featured stories.
+- Latest news.
+- Sport categories.
+- Competition categories.
+- Team-related news.
+- Player-related news.
+- Article detail pages.
+- Related stories.
+Create a clean editorial layout.
+
+Use image optimization.
+
+Include:
+- Headline.
+- Summary.
+- Author where available.
+- Publication date.
+- Source attribution.
+- Original article link.
+Do not scrape copyrighted content without permission.
+
+Use licensed content, approved news APIs, or original editorial material.
+
+Do not reproduce full copyrighted articles.
+
+If a news provider is not connected, show clearly labelled demonstration articles or a properly designed empty state.
+L. GLOBAL SEARCH
+Build a powerful search experience.
+
+Search across:
+- Teams.
+- Players.
+- Competitions.
+- Matches.
+- Sports.
+- Articles.
+Implement:
+- Search input.
+- Debouncing.
+- Keyboard navigation.
+- Search suggestions.
+- Recent searches.
+- Empty results.
+- Loading states.
+- Search result categories.
+Do not search the entire API repeatedly for every keystroke.
+
+Use caching and request cancellation.
+
+Search results must be navigable.
+M. PERSONALIZATION AND USER DASHBOARD
+Build the application with user accounts in mind from the beginning.
+
+The platform should support optional user authentication.
+
+Include:
+- Registration.
+- Login.
+- Logout.
+- Forgot password.
+- Password reset.
+- Email verification where supported.
+- User profile.
+- Profile settings.
+- Theme preferences.
+- Timezone preferences.
+- Favorite teams.
+- Favorite players.
+- Favorite competitions.
+- Saved matches.
+- Followed sports.
+- Personalized dashboard.
+- Notification preferences.
+Visitors must still be able to use the core platform without registering.
+
+If authentication is not configured, provide a clearly labelled guest experience.
+
+Do not build fake authentication that pretends to securely authenticate users.
+
+Create a proper authentication provider interface so that Firebase Authentication can be enabled through configuration.
+
+Do not make account creation a requirement for viewing scores.
+N. FAVORITES AND WATCHLIST
+Allow visitors to:
+- Favorite teams.
+- Favorite players.
+- Favorite competitions.
+- Save matches.
+- Follow particular sports.
+For guest users, preferences can be stored locally where appropriate.
+
+For authenticated users, synchronize preferences with the backend.
+
+Provide a clear distinction between local guest preferences and account-synchronized preferences.
+
+Handle conflicts and synchronization failures gracefully.
+O. NOTIFICATIONS AND ALERTS
+Design a notification system.
+
+Support configurable alerts for:
+- Match starting.
+- Goals.
+- Half-time.
+- Full-time.
+- Match results.
+- Team news.
+- Competition updates.
+- Favorite player updates.
+Only send notifications when a real notification provider is configured and permission has been granted.
+
+Implement the notification architecture without exposing credentials.
+
+Do not request browser notification permission immediately on page load.
+
+Ask only after the visitor explicitly enables notifications.
+P. USER SETTINGS
+Create a comprehensive settings section.
+
+Include:
+- Account settings.
+- Appearance.
+- Dark/light theme.
+- Language readiness.
+- Timezone.
+- Sports preferences.
+- Favorite teams.
+- Notification preferences.
+- Privacy.
+- Data management.
+- Account deletion where authentication and backend support it.
+Persist settings appropriately.
+
+4. DATA PROVIDER AND API ARCHITECTURE
+This is extremely important.
+
+Sports data is the foundation of the platform.
+
+Do not tightly couple the application to one sports API.
+
+Build a provider-independent data architecture.
+
+Create a common internal data model for:
+- Sports.
+- Competitions.
+- Seasons.
+- Teams.
+- Players.
+- Fixtures.
+- Live matches.
+- Results.
+- Standings.
+- Statistics.
+- Match events.
+- Lineups.
+- Articles.
+Create a provider interface that can support multiple sports data providers.
+
+Potential integrations to evaluate include:
+- API-Sports.
+- football-data.org.
+- TheSportsDB.
+- Sportmonks.
+- Other legitimate sports data providers.
+Check current API documentation, availability, licensing, coverage, rate limits, and pricing before choosing a provider.
+
+Do not assume that a free API provides all the required statistics.
+
+Do not assume every provider supports every sport.
+
+Create provider adapters.
+
+For example:
+
+SportsDataProvider
+- getSports()
+- getCompetitions()
+- getFixtures()
+- getLiveMatches()
+- getMatchDetails()
+- getStandings()
+- getTeam()
+- getTeamStatistics()
+- getPlayer()
+- getPlayerStatistics()
+- getMatchEvents()
+- search()
+Use clear typed interfaces.
+
+The rest of the application should not need to know which external provider supplies the data.
+
+Allow multiple providers to be configured for different sports where necessary.
+
+Implement data normalization.
+
+Validate external responses.
+
+Handle:
+- Missing fields.
+- Unexpected values.
+- Invalid timestamps.
+- Inconsistent team identifiers.
+- Incomplete statistics.
+- API errors.
+- Rate limits.
+- Network failures.
+Never trust external API responses blindly.
+API KEY SECURITY
+Never place private sports API keys in frontend code.
+
+Never commit private API keys to GitHub.
+
+Never expose keys through browser network requests.
+
+All private sports data requests must go through appropriate server-side functions.
+
+Use environment variables.
+
+Implement:
+- Request validation.
+- Provider selection.
+- Safe error responses.
+- Rate limiting where supported.
+- Caching.
+- Timeout handling.
+- Request deduplication where appropriate.
+Do not create a public API proxy that allows unrestricted arbitrary external requests.
+
+Allow only approved provider endpoints and validated parameters.
+
+5. REAL-TIME DATA AND LIVE UPDATES
+Live scores must behave like a real sports platform.
+
+Implement an appropriate update mechanism.
+
+Use provider-supported WebSockets or streaming APIs when available.
+
+Otherwise use intelligent polling.
+
+Polling must be controlled.
+
+Do not send requests every second for every match.
+
+Implement:
+- Different refresh intervals based on match status.
+- Slower refresh for upcoming and completed matches.
+- More frequent refresh for active matches where permitted.
+- Visibility-aware polling.
+- Request cancellation.
+- Exponential backoff.
+- Retry limits.
+- Rate-limit handling.
+- Cache invalidation.
+- Stale data indicators.
+When visitors switch browser tabs, reduce unnecessary requests.
+
+When the connection is lost, preserve the last known information and clearly show that it may be outdated.
+
+Display the last successful update time.
+
+Never display stale scores as though they were confirmed live.
+
+If live streaming is not supported by the provider, use polling and label the refresh behavior accurately.
+
+Implement a centralized real-time update service rather than creating independent uncontrolled timers in every component.
+
+6. DEMO DATA AND OFFLINE FUNCTIONALITY
+The application must work before external API credentials are available.
+
+Create a dedicated demo data provider.
+
+It should include coherent sample data for:
+- Sports.
+- Competitions.
+- Teams.
+- Players.
+- Fixtures.
+- Results.
+- Standings.
+- Match events.
+- Statistics.
+- News.
+The sample data should be internally consistent.
+
+For example, a team's fixtures, competition table, results, and match information should not contradict one another.
+
+Do not mix demo information with real provider data without clearly identifying the source.
+
+Show an unmistakable DEMO DATA label whenever sample data is being displayed.
+
+Do not show simulated scores with a LIVE badge.
+
+Create an obvious configuration mechanism:
+
+SPORTS_DATA_MODE=demo
+
+or
+
+SPORTS_DATA_MODE=live
+
+When live mode is selected without valid credentials, display a useful configuration message or gracefully use a clearly labelled demo fallback.
+
+Never silently pretend that demo mode is live mode.
+
+7. BACKEND AND DATABASE ARCHITECTURE
+Build the application so that persistent backend functionality can be activated easily.
+
+Preferred backend integration:
+
+Firebase.
+
+Use:
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Security Rules.
+- Firebase App Check where appropriate.
+- Firebase Cloud Functions or secure serverless functions when genuinely necessary.
+Create a clear backend service layer.
+
+The frontend should communicate with abstracted services rather than directly scattering database operations throughout components.
+
+Design appropriate collections for:
+
+users
+userPreferences
+favorites
+followedTeams
+followedPlayers
+savedMatches
+notificationPreferences
+userNotifications
+
+Define data ownership.
+
+Use server timestamps where appropriate.
+
+Use stable identifiers.
+
+Avoid storing large duplicated sports datasets in user documents.
+
+Do not use Firestore as a substitute for a sports data provider.
+
+Sports data should be fetched from appropriate providers and cached according to provider terms.
+
+Create security rules ensuring:
+- Users can read and update only their own private profile data.
+- Users cannot change their identity or role through ordinary profile updates.
+- Users cannot access other users' private information.
+- Users cannot write arbitrary administrative records.
+- Public data is only publicly accessible when intended.
+- All writes are validated.
+- Unauthenticated users cannot access private collections.
+Do not use open database rules.
+
+Never use test-mode Firestore rules in production.
+
+If Firebase configuration is unavailable, the application must still function in guest mode and demo mode.
+
+Create:
+- .env.example
+- Firebase initialization module.
+- Authentication service.
+- Database service.
+- Security rules file.
+- Database structure documentation.
+- Setup instructions.
+Do not place Firebase Admin credentials in frontend code.
+
+Do not require a backend merely to view public sports data.
+
+8. SERVERLESS BACKEND AND DEPLOYMENT COMPATIBILITY
+The project must be easy to deploy to both Vercel and Netlify.
+
+Design the serverless API architecture with this requirement in mind from the beginning.
+
+Provide the necessary deployment-specific function adapters where needed.
+
+Avoid tying core application logic to a deployment platform.
+
+Keep provider logic in reusable shared services.
+
+Implement the same API contracts regardless of hosting platform.
+
+Include:
+- Vercel configuration.
+- Netlify configuration.
+- Appropriate serverless function directories.
+- SPA routing configuration.
+- Environment variable documentation.
+- Cache configuration.
+- Security headers.
+- Production build settings.
+Do not duplicate business logic between Vercel and Netlify implementations.
+
+Where deployment platforms require different entry points, keep the platform-specific code extremely small and delegate to the same shared handlers.
+
+Verify that the actual production build works.
+
+Do not claim that a serverless backend has been deployed if it has only been generated locally.
+
+9. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+Performance is a non-negotiable requirement.
+
+The platform must feel fast, responsive, and polished.
+
+Do not build a heavy application that overwhelms visitors with loading screens.
+
+Prioritize actual performance over unnecessary visual effects.
+Loading
+Implement:
+- Fast initial rendering.
+- Code splitting.
+- Lazy loading.
+- Route-level loading.
+- Lightweight initial bundles.
+- Efficient asset loading.
+- Skeleton states.
+- Optimized images.
+- Appropriate font loading.
+- Proper error boundaries.
+Visitors should be able to see useful content quickly.
+Data performance
+Use TanStack Query or an equivalent reliable server-state solution.
+
+Implement:
+- Caching.
+- Stale-while-revalidate behavior where appropriate.
+- Request deduplication.
+- Pagination.
+- Infinite loading where useful.
+- Selective data fetching.
+- Request cancellation.
+- Background refetching.
+- Error retries with limits.
+Do not download thousands of matches, players, or statistics unnecessarily.
+
+Only request data needed for the current screen.
+Rendering
+Avoid unnecessary React re-renders.
+
+Use memoization where it genuinely helps.
+
+Avoid excessive global state.
+
+Do not make every component subscribe to the entire application store.
+
+Use efficient list rendering.
+
+Use virtualization for genuinely large lists.
+
+Do not render enormous tables on mobile.
+Images
+Use optimized images.
+
+Implement:
+- Responsive image sizes.
+- Lazy loading.
+- Correct image dimensions.
+- Appropriate modern formats.
+- Fallback images.
+- Image loading placeholders.
+Do not depend on unreliable image URLs.
+
+Avoid unnecessarily large team and player images.
+
+Use licensed or permitted images and logos.
+Charts
+Load charting code only when needed.
+
+Avoid displaying dozens of heavy charts on the initial homepage.
+
+Ensure charts remain responsive and readable.
+Performance targets
+Aim for:
+- Lighthouse Performance: 90+ where realistically achievable.
+- Accessibility: 95+.
+- Best Practices: 95+.
+- SEO: 95+.
+Treat these as optimization targets, not fabricated achievements.
+
+Aim for good Core Web Vitals.
+
+Measure the actual production build.
+
+Avoid unnecessary JavaScript.
+
+Do not sacrifice core functionality merely to achieve a Lighthouse score.
+
+10. PREMIUM UI/UX AND DESIGN SYSTEM
+Create an exceptionally polished interface.
+
+The design should be suitable for a professional global sports technology company.
+
+Use a coherent visual system throughout the application.
+
+Implement:
+- Beautiful navigation.
+- Responsive sidebars where appropriate.
+- Carefully structured content grids.
+- Excellent tables.
+- Sophisticated cards.
+- Premium match displays.
+- Clear scoreboards.
+- Well-designed tabs.
+- Dropdowns.
+- Search overlays.
+- Drawers.
+- Dialogs.
+- Tooltips.
+- Toast notifications.
+- Skeleton loaders.
+- Empty states.
+- Error states.
+- Success states.
+Every component must have complete states:
+- Default.
+- Hover.
+- Focus.
+- Active.
+- Selected.
+- Disabled.
+- Loading.
+- Error.
+Use subtle animations.
+
+Do not overuse animation.
+
+Do not use unnecessary glassmorphism.
+
+Do not make everything rounded excessively.
+
+Do not use excessive gradients.
+
+Do not create huge empty spaces.
+
+Do not squeeze information into unreadable tables.
+
+Do not use tiny typography for important statistics.
+
+Do not clutter screens with unnecessary cards.
+
+Every screen should have a clear visual hierarchy.
+11. RESPONSIVE DESIGN
+The application must work across:
+- Large desktop monitors.
+- Standard desktop screens.
+- Laptops.
+- Tablets.
+- Smartphones.
+Design mobile layouts intentionally.
+
+Do not simply shrink desktop tables and sidebars.
+
+For mobile:
+- Use responsive score cards.
+- Simplify navigation.
+- Provide compact match information.
+- Use horizontal scrolling only when appropriate.
+- Keep filters accessible.
+- Use appropriate bottom navigation if useful.
+- Make buttons touch-friendly.
+- Avoid horizontal page overflow.
+- Maintain readable statistics.
+- Make charts usable.
+- Keep important match information above the fold.
+Test at different viewport widths.
+
+Ensure all important functions remain available.
+12. SEARCH ENGINE OPTIMIZATION
+Implement proper SEO.
+
+Include:
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Social sharing metadata.
+- Semantic HTML.
+- Correct heading hierarchy.
+- Descriptive page URLs.
+- robots.txt.
+- sitemap.xml.
+- Favicon.
+- Structured data where appropriate.
+Public sports information should be discoverable.
+
+Do not make all page content dependent on client-side interactions.
+
+Do not expose private user information through indexing.
+
+Do not generate misleading structured data.
+13. SECURITY — HIGHEST PRIORITY
+Security is more important than visual appearance or convenience.
+
+Implement security throughout the architecture.
+Frontend security
+- Never expose private credentials.
+- Avoid unsafe HTML rendering.
+- Validate external URLs.
+- Use safe link handling.
+- Avoid unnecessary third-party scripts.
+- Sanitize untrusted content.
+- Validate API response structures.
+- Do not store passwords or secrets in browser storage.
+- Do not place private user data in public caches.
+- Keep dependencies maintained.
+- Audit dependencies.
+Backend security
+- Validate all incoming requests.
+- Use strict schemas.
+- Validate query parameters.
+- Sanitize appropriate inputs.
+- Restrict allowed endpoints.
+- Apply rate limits.
+- Use safe error responses.
+- Avoid leaking internal implementation details.
+- Protect privileged operations.
+- Keep administrative capabilities server-side.
+Authentication security
+If Firebase Authentication is configured:
+- Use the official authentication SDK.
+- Protect private routes appropriately.
+- Handle expired sessions.
+- Handle password resets securely.
+- Protect account settings.
+- Enforce database rules independently of frontend checks.
+- Never assume a hidden UI element provides security.
+API security
+- Keep sports API credentials server-side.
+- Do not expose provider keys.
+- Do not allow unrestricted proxy requests.
+- Validate provider identifiers.
+- Prevent arbitrary URL fetching.
+- Use request timeouts.
+- Apply sensible caching.
+- Avoid leaking API errors or secrets.
+HTTP security
+Configure appropriate security headers where supported:
+- Content-Security-Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+Ensure the Content Security Policy allows only the legitimate resources required by the application.
+
+Use HTTPS in production.
+
+Never commit .env files.
+
+Create .gitignore rules that exclude secrets, credentials, local databases, build artifacts, and unnecessary files.
+
+Perform dependency vulnerability checks.
+
+Do not claim that a security audit passed unless it was actually executed.
+
+14. ACCESSIBILITY AND INTERNATIONALIZATION
+Implement accessibility from the beginning.
+
+Include:
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Screen-reader labels.
+- Accessible dialogs.
+- Accessible tables.
+- Proper contrast.
+- Reduced-motion preferences.
+- Descriptive image alternatives.
+- Accessible chart summaries.
+- Form error announcements.
+Plan the application for international use.
+
+Support:
+- Correct local time display.
+- Configurable timezone.
+- International date formatting.
+- Locale-aware numbers.
+- Currency-independent sports statistics.
+- Translation-ready text architecture.
+Do not hardcode timezones.
+
+Do not assume all visitors are in the same country.
+
+15. ERROR HANDLING AND RESILIENCE
+Handle every important failure scenario.
+
+Examples:
+- API unavailable.
+- API rate limit reached.
+- Invalid API response.
+- Missing player image.
+- Missing team crest.
+- Database unavailable.
+- Authentication unavailable.
+- Network disconnection.
+- Failed search.
+- Failed notification registration.
+- Missing environment variables.
+- Invalid match identifier.
+- Invalid route.
+Provide meaningful loading, empty, and error states.
+
+Never show a blank page because one API request failed.
+
+Never allow one unavailable integration to break unrelated sections.
+
+Keep the demo mode functional.
+
+Use error boundaries.
+
+Log useful development errors without exposing sensitive production information.
+
+16. PROJECT STRUCTURE
+Create a clean and manageable project structure.
+
+Do not create hundreds of unnecessary files.
+
+Do not place the entire application in one component.
+
+Organize the project logically.
+
+Use a structure similar to:
+
+src/
+app/
+App.tsx
+router/
+providers/
+config/
+
+components/
+layout/
+navigation/
+ui/
+feedback/
+data-display/
+
+features/
+home/
+live-scores/
+matches/
+fixtures/
+standings/
+teams/
+players/
+competitions/
+analytics/
+news/
+search/
+favorites/
+notifications/
+authentication/
+settings/
+
+services/
+api/
+sports/
+auth/
+database/
+notifications/
+
+data/
+demo/
+constants/
+
+hooks/
+stores/
+types/
+utils/
+styles/
+
+assets/
+
+api/
+shared/
+providers/
+
+netlify/
+functions/
+
+public/
+images/
+icons/
+
+firebase/
+firestore.rules
+firestore.indexes.json
+
+tests/
+unit/
+integration/
+e2e/
+
+Include the appropriate configuration files:
+- package.json
+- vite.config.ts
+- tsconfig.json
+- eslint.config.js
+- .gitignore
+- .env.example
+- README.md
+- LICENSE
+- vercel.json where needed
+- netlify.toml
+Adjust the structure intelligently.
+
+Keep deployment-specific code separate from core application logic.
+
+17. TESTING AND VALIDATION
+Testing is mandatory.
+
+Do not assume the application works because the code was generated.
+
+Use appropriate testing tools:
+- Vitest.
+- React Testing Library.
+- Playwright.
+- TypeScript compiler.
+- ESLint.
+- Dependency auditing tools.
+Test:
+1. Application startup.
+2. Navigation.
+3. Homepage.
+4. Live score filtering.
+5. Sport switching.
+6. Date navigation.
+7. Match details.
+8. Match timelines.
+9. Standings.
+10. Team profiles.
+11. Player profiles.
+12. Search.
+13. Favorites.
+14. Guest mode.
+15. Authentication flows when configured.
+16. Database operations when configured.
+17. Responsive layouts.
+18. Loading states.
+19. Error states.
+20. API failures.
+21. Demo mode.
+22. Production build.
+23. Direct URL navigation.
+24. Accessibility basics.
+25. Security-sensitive operations.
+Fix errors instead of hiding them.
+
+Do not disable important checks to obtain a successful build.
+
+Run the actual production build.
+
+Test the application as a visitor would use it.
+
+Do not claim tests passed unless they were actually executed.
+
+18. FINAL PROJECT DOCUMENTATION
+Create a comprehensive README.md.
+
+Explain:
+- What the application does.
+- Main features.
+- Technology stack.
+- Project structure.
+- Local installation.
+- Development commands.
+- Production build.
+- Demo mode.
+- Live API configuration.
+- Sports provider configuration.
+- API key setup.
+- Firebase configuration.
+- Authentication setup.
+- Firestore setup.
+- Firestore security rules.
+- Vercel deployment.
+- Netlify deployment.
+- Environment variables.
+- Testing.
+- Troubleshooting.
+Create an .env.example containing all required variable names and safe placeholder values.
+
+Clearly identify which features work immediately and which require external configuration.
+
+Do not include actual credentials.
+
+Do not leave deployment instructions incomplete.
+
+19. DEPLOYMENT REQUIREMENTS
+The final application must be prepared for both Vercel and Netlify.
+
+The deployment must support:
+- Frontend hosting.
+- Client-side routing.
+- Serverless API functions.
+- Environment variables.
+- Secure API key handling.
+- Static asset delivery.
+- Appropriate caching.
+- Security headers.
+Keep the two deployment configurations consistent.
+
+Verify that:
+- The production build completes.
+- Assets resolve correctly.
+- Direct navigation to internal routes works.
+- Refreshing internal pages works.
+- API routes are correctly configured.
+- Missing credentials do not crash the application.
+- Demo mode works after deployment.
+- No development-only assumptions remain.
+Do not claim that a deployment is live unless you actually have the necessary access and have verified it.
+
+20. FINAL PRODUCT QUALITY STANDARD
+The finished product must be a complete, coherent sports intelligence platform.
+
+I do not want:
+- A simple ESPN clone.
+- A static dashboard.
+- A collection of disconnected pages.
+- Fake live scores.
+- Fake player statistics.
+- Nonfunctional filters.
+- Dead buttons.
+- Fake authentication.
+- Fake API integrations.
+- Unprotected API keys.
+- Open database security rules.
+- Unoptimized images.
+- Excessively heavy dependencies.
+- Unnecessary animations.
+- Poor mobile layouts.
+- Unreadable statistics.
+- Endless loading screens.
+- Broken internal navigation.
+- Incomplete deployment configuration.
+- Placeholder functionality presented as completed functionality.
+I want:
+- A beautiful, original identity.
+- A fully functional homepage.
+- A complete live scores center.
+- Dedicated match centers.
+- Fixtures and results.
+- Dynamic standings.
+- Team profiles.
+- Player profiles.
+- Competition pages.
+- Interactive statistical analysis.
+- Sports news architecture.
+- Global search.
+- Favorites.
+- User settings.
+- Authentication architecture.
+- Database architecture.
+- Real API integration architecture.
+- Real-time update architecture.
+- Demo mode.
+- Secure backend adapters.
+- Responsive interfaces.
+- Accessibility.
+- Excellent performance.
+- Comprehensive documentation.
+- Deployment readiness.
+Every feature must be implemented to the extent possible within the available tools and credentials.
+
+Do not substitute a description of a feature for its implementation.
+
+Do not create a button that says a feature is coming soon when a meaningful working implementation is possible.
+
+If an external integration cannot be activated, build the complete integration foundation and explain exactly what is missing.
+21. EXECUTION INSTRUCTIONS — COMPLETE THE PROJECT IN ONE CONTINUOUS RUN
+This is an explicit instruction.
+
+I want the entire application built from beginning to end using this single master instruction.
+
+Do not stop after creating the design proposal.
+
+Do not stop after generating the folder structure.
+
+Do not stop after building the homepage.
+
+Do not wait for my approval between implementation stages.
+
+Do not respond with only a roadmap.
+
+Do not ask me to choose between technologies when a reasonable professional decision can be made.
+
+Make the best technical and creative decisions yourself.
+
+Work systematically through the entire application.
+
+First analyze the requirements and establish the architecture internally.
+
+Then implement the complete application.
+
+Inspect the generated code.
+
+Run available tests.
+
+Run the production build.
+
+Identify problems.
+
+Fix problems.
+
+Repeat the verification process until the application is as reliable as your available environment allows.
+
+Prioritize finishing the actual working product over generating lengthy explanations.
+
+If execution limits prevent completion, prioritize the most important functioning application features, preserve a consistent architecture, and clearly document everything remaining.
+
+Do not delete working functionality to make room for new features.
+
+Do not overwrite files without inspecting their existing contents.
+
+Keep the project clean and understandable.
+
+Do not create unnecessary abstractions.
+
+Do not leave critical functionality broken.
+
+Do not fabricate test results.
+
+Do not fabricate external integrations.
+
+Do not fabricate deployment success.
+
+22. FINAL ACCEPTANCE CHECKLIST
+Before declaring completion, verify the following:
+
+[ ] Application starts successfully.
+
+[ ] Production build succeeds.
+
+[ ] TypeScript checks pass.
+
+[ ] Lint checks pass.
+
+[ ] Homepage works.
+
+[ ] Sports navigation works.
+
+[ ] Live scores interface works.
+
+[ ] Demo data is clearly identified.
+
+[ ] Match detail pages work.
+
+[ ] Fixtures and results work.
+
+[ ] Standings work.
+
+[ ] Team profiles work.
+
+[ ] Player profiles work.
+
+[ ] Competition pages work.
+
+[ ] Analytics charts work.
+
+[ ] Search works.
+
+[ ] Favorites work in guest mode.
+
+[ ] Authentication is correctly integrated or clearly marked as awaiting configuration.
+
+[ ] Backend architecture is implemented.
+
+[ ] Database schema and security rules are provided.
+
+[ ] Sports API adapters are implemented.
+
+[ ] API credentials remain server-side.
+
+[ ] Real-time update architecture works with the configured provider.
+
+[ ] Responsive layouts work.
+
+[ ] Accessibility basics are implemented.
+
+[ ] Error handling is implemented.
+
+[ ] Performance has been evaluated.
+
+[ ] Security checks have been performed.
+
+[ ] Vercel deployment configuration is included.
+
+[ ] Netlify deployment configuration is included.
+
+[ ] README is complete.
+
+[ ] .env.example is complete.
+
+[ ] No known critical bugs remain.
+FINAL DIRECTIVE
+Build a world-class global sports intelligence platform.
+
+Think like a senior engineering organization responsible for delivering a real commercial software product.
+
+Make the experience beautiful, but never let appearance compromise usability.
+
+Make it comprehensive, but never let complexity compromise performance.
+
+Make it powerful, but never let functionality compromise security.
+
+Make it scalable, but never introduce unnecessary infrastructure.
+
+Make it data-rich, but never fabricate information.
+
+Make it easy to deploy, maintain, extend, and operate.
+
+I want the most complete, polished, lightweight, reliable, secure, and professionally engineered implementation you can produce.
+
+Use your best judgment throughout.
+
+Do not settle for an ordinary result.
+
+Start building the actual application now, implement the entire project in one continuous execution, and do not stop at a proposal or prototype.
+
+
+
+
+
+Important decisions I would keep
+There are five things I particularly want Google AI Studio to get right:
+
+1. No forced registration: Visitors must be able to access live scores, fixtures, standings, and public statistics without creating accounts.
+
+2. Backend-ready from day one: Authentication, Firestore, user preferences, favorites, notifications, and secure serverless functions should have proper architecture even if you configure the actual credentials later.
+
+3. Real sports data: Never confuse demonstration data with live information. API integration must be provider-independent so you can change providers without rebuilding the entire application.
+
+4. Lightweight architecture: Avoid unnecessary libraries, excessive dependencies, enormous bundles, and uncontrolled API requests.
+
+5. Deployment flexibility: Keep the application deployable to either Vercel or Netlify, with their respective serverless configurations properly handled.
